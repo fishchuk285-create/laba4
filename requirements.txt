@@ -1,0 +1,10 @@
+requests
+numpy
+pandas
+pillow
+colorama
+beautifulsoup4
+pydantic
+sympy
+tabulate
+art
